@@ -5,7 +5,8 @@ A verified snapshot of AI voice/video cloning and related tools tracked by
 availability, official website, and the date each entry was last checked
 against the vendor's official pages.
 
-- **Snapshot date:** 2026-12-31
+- **Snapshot date:** 2027-01-02
+- **Latest file:** `lclone-tools-2027-01-02.csv`
 - **Rows:** 353 tools
 - **Source:** https://www.lclone.com (tool directory pages; each row's
   `source_url` points to the tool's page on Lclone)
@@ -32,7 +33,7 @@ against the vendor's official pages.
   starting price; the regular published price is used.
 - Fields that could not be confirmed from an official source are marked
   `unverified` rather than estimated or copied from other directories.
-  In this snapshot, 152 of 353 starting prices (43.1%) and 27 of 353
+  In this snapshot, 151 of 353 starting prices (42.8%) and 27 of 353
   free-tier values (7.6%) are `unverified` — mostly tools whose pricing is
   usage-based, quote-only, or not published.
 - `official_url` values are plain vendor URLs with no affiliate parameters.
@@ -42,11 +43,11 @@ against the vendor's official pages.
 - Every row carries its own `last_verified` date. Treat a row as **stale
   90 days after its `last_verified` date**: prices change, and a stale row
   should be re-checked against the vendor's pricing page before use.
-- This snapshot's verification dates range from 2026-11-29 to 2026-12-19,
-  so rows begin expiring from late February 2027.
-- Lclone re-checks entries on a rolling basis (popular tools roughly every
-  30 days, others roughly every 90 days) and publishes updated snapshots;
-  always prefer the newest snapshot and check `last_verified` per row.
+- This snapshot's verification dates range from 2026-11-29 to 2026-12-31,
+  so rows begin expiring from 2027-02-27.
+- Lclone re-checks entries on a rolling basis and publishes updated
+  snapshots when entries change; always prefer the newest snapshot and
+  check `last_verified` per row. Older dated CSV files are kept as history.
 
 ## Attribution
 
