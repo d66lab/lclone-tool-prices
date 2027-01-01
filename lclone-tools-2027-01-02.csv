@@ -1,0 +1,354 @@
+tool_name,category,starting_price,has_free_tier,official_url,last_verified,source_url
+A2E,声音克隆; 数字人,$14.9/月（Pro）,yes,https://a2e.ai,2026-12-03,https://www.lclone.com/tools/a2e/
+ACE-Step,音乐生成,unverified,yes,https://github.com/ace-step/ACE-Step,2026-12-03,https://www.lclone.com/tools/ace-step/
+Adobe Express,视频编辑,unverified,yes,https://www.adobe.com/express/,2026-12-01,https://www.lclone.com/tools/adobe-express/
+Adobe Firefly,图像生成,£9.98/月起,yes,https://firefly.adobe.com,2026-12-03,https://www.lclone.com/tools/adobe-firefly/
+Adobe Photoshop,图像编辑,unverified,yes,https://www.adobe.com/products/photoshop.html,2026-12-01,https://www.lclone.com/tools/adobe-photoshop/
+Adobe Podcast 增强,音频处理,$9.99/月起,yes,https://podcast.adobe.com,2026-12-01,https://www.lclone.com/tools/adobe-podcast/
+Adobe Premiere Pro,视频编辑,unverified,no,https://www.adobe.com/products/premiere.html,2026-12-01,https://www.lclone.com/tools/adobe-premiere/
+AI Avatar Art,数字人; 口型同步,$39.9/月起,yes,https://ai-avatar.art,2026-12-01,https://www.lclone.com/tools/ai-avatar-art/
+AI Dubbing.io,声音克隆; 视频配音翻译; 口型同步,$15/月起,yes,https://aidubbing.io,2026-12-01,https://www.lclone.com/tools/ai-dubbing-io/
+AI Studios,数字人; 口型同步,$29/月起,yes,https://www.aistudios.com,2026-12-03,https://www.lclone.com/tools/ai-studios/
+AI UGC Ads,数字人,$29/月起,no,https://aiugcads.net,2026-12-03,https://www.lclone.com/tools/ai-ugc-ads/
+AIGF,照片克隆,unverified,unverified,https://www.aigf.art,2026-12-01,https://www.lclone.com/tools/aigf/
+Airtable MCP,MCP 服务器,unverified,yes,https://github.com/domdomegg/airtable-mcp-server,2026-12-01,https://www.lclone.com/tools/airtable-mcp/
+AIVA,音乐生成,€11/月起,yes,https://www.aiva.ai,2026-12-01,https://www.lclone.com/tools/aiva/
+AKOOL,声音克隆; 数字人; 口型同步,$12/月起,yes,https://akool.com,2026-12-01,https://www.lclone.com/tools/akool/
+All Voice Lab,声音克隆; 视频配音翻译,unverified,yes,https://allvoicelab.com,2026-12-18,https://www.lclone.com/tools/all-voice-lab/
+Altered,声音克隆; 变声,$30/月起 (年付),yes,https://www.altered.ai,2026-12-01,https://www.lclone.com/tools/altered/
+Anam.ai,数字人,$12/月起,yes,https://anam.ai,2026-12-01,https://www.lclone.com/tools/anam-ai/
+Anijam AI,口型同步,$25/月起,yes,https://www.anijam.ai,2026-12-01,https://www.lclone.com/tools/anijam-ai/
+Anthropic 平台,模型 API,按量计费，Haiku 入门约 $0.125/MTok (输入),no,https://www.anthropic.com/api,2026-12-01,https://www.lclone.com/tools/anthropic-platform/
+Apify MCP,MCP 服务器,unverified,yes,https://github.com/apify/actors-mcp-server,2026-12-01,https://www.lclone.com/tools/apify-mcp/
+Aragon AI,照片克隆,$44/次起,yes,https://www.aragon.ai,2026-12-03,https://www.lclone.com/tools/aragon-ai/
+Artflow,口型同步,$6.25/月起,yes,https://app.artflow.ai,2026-12-01,https://www.lclone.com/tools/artflow/
+arXiv MCP,MCP 服务器,unverified,yes,https://github.com/blazickjp/arxiv-mcp-server,2026-12-01,https://www.lclone.com/tools/arxiv-mcp/
+AssemblyAI,语音转写,unverified,yes,https://www.assemblyai.com,2026-12-01,https://www.lclone.com/tools/assemblyai/
+Async,声音克隆,unverified,yes,https://async.com,2026-12-01,https://www.lclone.com/tools/async/
+Atlassian MCP（社区版）,MCP 服务器,unverified,yes,https://github.com/sooperset/mcp-atlassian,2026-12-01,https://www.lclone.com/tools/atlassian-mcp/
+Audimee,声音克隆; 歌声克隆,$12/月起,yes,https://audimee.com,2026-12-01,https://www.lclone.com/tools/audimee/
+Audioread,配音合成,unverified,yes,https://audioread.com,2026-12-01,https://www.lclone.com/tools/audioread/
+Auphonic,音频处理,$11/月起,yes,https://auphonic.com,2026-12-01,https://www.lclone.com/tools/auphonic/
+AutoDL,GPU 云,¥0.88/时起,yes,https://www.autodl.com,2026-12-31,https://www.lclone.com/tools/autodl/
+Autodraft AI,口型同步,$27/月起,yes,https://autodraft.in,2026-12-01,https://www.lclone.com/tools/autodraft-ai/
+AutoGen,AI Agent,unverified,yes,https://github.com/microsoft/autogen,2026-12-01,https://www.lclone.com/tools/autogen/
+Avatar AI,数字人; 照片克隆,$9/月起（年付折合）,yes,https://photoai.com,2026-12-03,https://www.lclone.com/tools/avatar-ai/
+AvatarStyle,照片克隆,按量计费，最低 $1.00/3次生成,yes,https://www.avatarstyle.me,2026-12-01,https://www.lclone.com/tools/avatarstyle/
+AWS MCP 服务器集,MCP 服务器,unverified,yes,https://github.com/awslabs/mcp,2026-12-01,https://www.lclone.com/tools/aws-mcp/
+Azure MCP,MCP 服务器,unverified,yes,https://github.com/Azure/azure-mcp,2026-12-01,https://www.lclone.com/tools/azure-mcp/
+Beam,GPU 云,沙盒/虚拟机 $0.06/小时起,no,https://www.beam.cloud,2026-11-30,https://www.lclone.com/tools/beam/
+Beatoven.ai,音乐生成,unverified,yes,https://www.beatoven.ai,2026-12-03,https://www.lclone.com/tools/beatoven/
+BHuman,数字人,$39/月起,yes,https://www.bhuman.ai,2026-12-01,https://www.lclone.com/tools/bhuman/
+Blender MCP,MCP 服务器,unverified,yes,https://github.com/ahujasid/blender-mcp,2026-12-01,https://www.lclone.com/tools/blender-mcp/
+BlipCut,声音克隆; 视频配音翻译; 口型同步,unverified,yes,https://videotranslator.blipcut.com,2026-12-03,https://www.lclone.com/tools/blipcut/
+Brave Search 搜索,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search,2026-12-01,https://www.lclone.com/tools/brave-search-mcp/
+Browserbase MCP,MCP 服务器,unverified,yes,https://github.com/browserbase/mcp-server-browserbase,2026-12-01,https://www.lclone.com/tools/browserbase-mcp/
+Buzz,语音转写,unverified,yes,https://github.com/chidiwilliams/buzz,2026-12-01,https://www.lclone.com/tools/buzz/
+CAMB.AI,视频配音翻译,$5/月起,yes,https://www.camb.ai,2026-12-01,https://www.lclone.com/tools/camb-ai/
+Canva 可画,图像编辑,$18/月起,yes,https://www.canva.com,2026-12-01,https://www.lclone.com/tools/canva/
+CapCut 剪映国际版,视频编辑,$12.49/月起 (Teams 2席) / $19.99/月起 (Pro个人),yes,https://www.capcut.com,2026-12-01,https://www.lclone.com/tools/capcut/
+Captions,数字人; 视频配音翻译,$29.99/月起,yes,https://captions.ai,2026-12-01,https://www.lclone.com/tools/captions/
+CastReader,声音克隆,$4.99/月起,yes,https://castreader.com,2026-12-01,https://www.lclone.com/tools/castreader/
+Cerebras,模型 API,unverified,yes,https://www.cerebras.ai,2026-12-01,https://www.lclone.com/tools/cerebras/
+ChatGPT 图像生成,图像生成,unverified,yes,https://chatgpt.com,2026-12-03,https://www.lclone.com/tools/chatgpt-images/
+Checksub,视频配音翻译,$12/月起（Junior 年付月均价）,yes,https://www.checksub.com,2026-12-01,https://www.lclone.com/tools/checksub/
+Cleanup.pictures,图像编辑,$5/月起,yes,https://cleanup.pictures,2026-12-01,https://www.lclone.com/tools/cleanup-pictures/
+Cleanvoice,音频处理,$11/月起,yes,https://cleanvoice.ai,2026-12-01,https://www.lclone.com/tools/cleanvoice/
+ClickHouse MCP,MCP 服务器,unverified,yes,https://github.com/ClickHouse/mcp-clickhouse,2026-12-01,https://www.lclone.com/tools/clickhouse-mcp/
+Clipchamp,视频编辑,unverified,yes,https://clipchamp.com,2026-12-01,https://www.lclone.com/tools/clipchamp/
+Clipdrop,图像编辑,unverified,yes,https://clipdrop.co,2026-12-01,https://www.lclone.com/tools/clipdrop/
+ClipMode,照片克隆,$50/月起,yes,https://clipmode.ai,2026-12-01,https://www.lclone.com/tools/clipmode/
+Cloudflare MCP,MCP 服务器,unverified,yes,https://github.com/cloudflare/mcp-server-cloudflare,2026-12-01,https://www.lclone.com/tools/cloudflare-mcp/
+CMeIn,照片克隆,$2.99/起,yes,https://cmein.com,2026-12-01,https://www.lclone.com/tools/cmein/
+CogVideoX,视频生成,unverified,yes,https://github.com/zai-org/CogVideo,2026-12-01,https://www.lclone.com/tools/cogvideo/
+Colossyan,数字人,$59/月（Professional，年付）,yes,https://www.colossyan.com,2026-12-01,https://www.lclone.com/tools/colossyan/
+Composio,MCP 服务器,unverified,yes,https://github.com/ComposioHQ/composio,2026-12-03,https://www.lclone.com/tools/composio/
+Context7,MCP 服务器,unverified,yes,https://github.com/upstash/context7,2026-12-01,https://www.lclone.com/tools/context7/
+CopyKitten,声音克隆,$3.49/月,yes,https://copykittenbot.com,2026-12-01,https://www.lclone.com/tools/copykitten/
+CoreWeave,GPU 云,unverified,unverified,https://www.coreweave.com,2026-12-01,https://www.lclone.com/tools/coreweave/
+CrewAI,AI Agent,unverified,yes,https://crewai.com,2026-12-01,https://www.lclone.com/tools/crewai/
+Crikk,配音合成,$14/月起,yes,https://crikk.com,2026-12-01,https://www.lclone.com/tools/crikk/
+Cursor,AI Agent,$8/月起,yes,https://cursor.com,2026-12-01,https://www.lclone.com/tools/cursor/
+D-ID,数字人,$5.9/月起,yes,https://www.d-id.com,2026-12-03,https://www.lclone.com/tools/d-id/
+DeepBliss,声音克隆,$12.5/月起（年付折算月均）,yes,https://www.deepbliss.me,2026-12-01,https://www.lclone.com/tools/deepbliss/
+Deepgram,语音转写,unverified,yes,https://deepgram.com,2026-12-01,https://www.lclone.com/tools/deepgram/
+DeepInfra,模型 API,unverified,yes,https://deepinfra.com,2026-12-01,https://www.lclone.com/tools/deepinfra/
+DeepSeek 开放平台,模型 API,unverified,yes,https://platform.deepseek.com,2026-12-01,https://www.lclone.com/tools/deepseek-platform/
+Deepware,深伪检测,unverified,yes,https://deepware.ai,2026-12-01,https://www.lclone.com/tools/deepware/
+Descript,声音克隆,$16/月起,yes,https://www.descript.com,2026-12-01,https://www.lclone.com/tools/descript/
+Devin,AI Agent,$20/月起,yes,https://devin.ai,2026-12-01,https://www.lclone.com/tools/devin/
+Dify,AI Agent,$49.17/月起（年付 $590 折合）,yes,https://dify.ai,2026-12-01,https://www.lclone.com/tools/dify/
+Discord MCP,MCP 服务器,unverified,yes,https://github.com/hanweg/mcp-discord,2026-12-01,https://www.lclone.com/tools/discord-mcp/
+Docker MCP 工具包,MCP 服务器,unverified,yes,https://docs.docker.com/ai/mcp-catalog-and-toolkit/,2026-12-01,https://www.lclone.com/tools/docker-mcp/
+DomoAI,口型同步,$13/月起,yes,https://www.domoai.app,2026-12-01,https://www.lclone.com/tools/domoai/
+Dub AI,声音克隆; 视频配音翻译,$60/月起,yes,https://www.trydub.com,2026-12-01,https://www.lclone.com/tools/dub-ai/
+Dubbing AI,声音克隆; 变声,unverified,yes,https://dubbingai.io,2026-12-01,https://www.lclone.com/tools/dubbing-ai/
+Dubverse,视频配音翻译,$18/月起,yes,https://dubverse.ai,2026-12-01,https://www.lclone.com/tools/dubverse/
+E2B MCP,MCP 服务器,unverified,yes,https://github.com/e2b-dev/mcp-server,2026-12-01,https://www.lclone.com/tools/e2b-mcp/
+Easy-Peasy.AI,数字人,$8/月起,yes,https://easy-peasy.ai,2026-12-01,https://www.lclone.com/tools/easy-peasy-ai/
+Elai.io,数字人,$23/月起(Creator 年付折算),yes,https://elai.io,2026-12-01,https://www.lclone.com/tools/elai-io/
+Eleven Music,音乐生成,$6/月起,yes,https://elevenlabs.io/music,2026-12-01,https://www.lclone.com/tools/elevenlabs-music/
+ElevenLabs,声音克隆,$6/月起,yes,https://elevenlabs.io,2026-12-30,https://www.lclone.com/tools/elevenlabs/
+Everything 演示服务器,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/everything,2026-12-01,https://www.lclone.com/tools/mcp-everything/
+Exa MCP,MCP 服务器,unverified,yes,https://github.com/exa-labs/exa-mcp-server,2026-12-03,https://www.lclone.com/tools/exa-mcp/
+FaceHub AI,数字人; 照片克隆,$4.99/100 积分（一次性）,yes,https://facehub.ai,2026-12-01,https://www.lclone.com/tools/facehub-ai/
+fal.ai,模型 API,unverified,yes,https://fal.ai,2026-12-01,https://www.lclone.com/tools/fal-ai/
+Fetch 网页抓取,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/fetch,2026-12-01,https://www.lclone.com/tools/mcp-fetch/
+Figma MCP,MCP 服务器,unverified,yes,https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server,2026-12-01,https://www.lclone.com/tools/figma-mcp/
+Filesystem 文件系统,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem,2026-12-03,https://www.lclone.com/tools/mcp-filesystem/
+Filmora,视频编辑,unverified,yes,https://filmora.wondershare.com,2026-12-03,https://www.lclone.com/tools/filmora/
+Firecrawl MCP,MCP 服务器,unverified,yes,https://github.com/firecrawl/firecrawl-mcp-server,2026-12-01,https://www.lclone.com/tools/firecrawl-mcp/
+Fireworks AI,模型 API,$8/月起,yes,https://fireworks.ai,2026-12-01,https://www.lclone.com/tools/fireworks-ai/
+Fliki,声音克隆; 数字人; 视频配音翻译,$28/月起,yes,https://fliki.ai,2026-12-18,https://www.lclone.com/tools/fliki/
+Flowise,AI Agent,$35/月起,yes,https://flowiseai.com,2026-12-01,https://www.lclone.com/tools/flowise/
+FlowSpeech,配音合成,$19/月起,yes,https://flowspeech.io,2026-12-01,https://www.lclone.com/tools/flowspeech/
+FLUX,图像生成,按量计费，单图 $0.008 起,yes,https://bfl.ai,2026-12-01,https://www.lclone.com/tools/flux/
+Fotor,图像编辑,unverified,yes,https://www.fotor.com,2026-12-01,https://www.lclone.com/tools/fotor/
+Fotoria,照片克隆,$29 起（Basic，40 张）,unverified,https://www.fotoria.com,2026-12-01,https://www.lclone.com/tools/fotoria/
+Fotto AI,照片克隆,$29.99/次,yes,https://fotto.ai,2026-12-01,https://www.lclone.com/tools/fotto-ai/
+FramePack,视频生成,unverified,yes,https://github.com/lllyasviel/FramePack,2026-12-01,https://www.lclone.com/tools/framepack/
+Free Text-To-Speech,配音合成,$9.99/月起,yes,https://www.text-to-speech.online,2026-12-01,https://www.lclone.com/tools/free-text-to-speech/
+Freepik,图像编辑,$20/月起,no,https://www.freepik.com,2026-12-01,https://www.lclone.com/tools/freepik/
+Freesong,声音克隆,$14.9/月起,yes,https://freesong.ai,2026-12-01,https://www.lclone.com/tools/freesong/
+Gandr,声音克隆,$10/月起,yes,https://gandr.ai,2026-12-01,https://www.lclone.com/tools/gandr/
+Genspark,AI Agent,unverified,yes,https://www.genspark.ai,2026-12-03,https://www.lclone.com/tools/genspark/
+Genve AI,声音克隆; 视频配音翻译; 口型同步,$12/月起,yes,https://www.genve.ai,2026-12-01,https://www.lclone.com/tools/genve-ai/
+Git 版本库,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/git,2026-12-01,https://www.lclone.com/tools/mcp-git/
+GitHub MCP Server,MCP 服务器,unverified,yes,https://github.com/github/github-mcp-server,2026-12-01,https://www.lclone.com/tools/github-mcp/
+GitLab 代码托管,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gitlab,2026-12-01,https://www.lclone.com/tools/gitlab-mcp/
+Gladia,语音转写,unverified,yes,https://www.gladia.io,2026-12-01,https://www.lclone.com/tools/gladia/
+Gling,视频编辑,$20/月起,yes,https://www.gling.ai,2026-12-01,https://www.lclone.com/tools/gling/
+GoEnhance AI,口型同步,$9.99/月（Basic）,yes,https://www.goenhance.ai,2026-12-01,https://www.lclone.com/tools/goenhance-ai/
+Google AI Studio,模型 API,unverified,yes,https://aistudio.google.com,2026-12-01,https://www.lclone.com/tools/google-ai-studio/
+Google Drive 云盘,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive,2026-12-01,https://www.lclone.com/tools/google-drive-mcp/
+Google Imagen,图像生成,unverified,yes,https://deepmind.google/technologies/imagen-3/,2026-12-01,https://www.lclone.com/tools/google-imagen/
+Google Maps 地图,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/google-maps,2026-12-01,https://www.lclone.com/tools/google-maps-mcp/
+Google Veo,视频生成,unverified,yes,https://deepmind.google/technologies/veo/,2026-12-01,https://www.lclone.com/tools/google-veo/
+Google Workspace MCP,MCP 服务器,unverified,yes,https://github.com/taylorwilsdon/google_workspace_mcp,2026-12-01,https://www.lclone.com/tools/google-workspace-mcp/
+Gotalk,配音合成,$24.78/月起,yes,https://gotalk.ai,2026-12-01,https://www.lclone.com/tools/gotalk/
+Grafana MCP,MCP 服务器,unverified,yes,https://github.com/grafana/mcp-grafana,2026-12-01,https://www.lclone.com/tools/grafana-mcp/
+Groq,模型 API,unverified,yes,https://groq.com,2026-12-03,https://www.lclone.com/tools/groq/
+HeadshotPro,照片克隆,$29 起（一次性）,no,https://www.headshotpro.com,2026-12-03,https://www.lclone.com/tools/headshotpro/
+Hei.io,声音克隆,$10/小时/月起,yes,https://hei.io,2026-12-01,https://www.lclone.com/tools/hei-io/
+HeyGen,声音克隆; 数字人; 口型同步,$29/月起,yes,https://www.heygen.com,2026-12-01,https://www.lclone.com/tools/heygen/
+HitPaw VoicePea,声音克隆; 变声,$9.95/月起,yes,https://www.hitpaw.com,2026-12-18,https://www.lclone.com/tools/hitpaw-voicepea/
+Hive Moderation,深伪检测,unverified,unverified,https://hivemoderation.com,2026-12-01,https://www.lclone.com/tools/hive-moderation/
+Hugging Face,模型 API,$9/月起,yes,https://huggingface.co,2026-12-01,https://www.lclone.com/tools/huggingface/
+Hyperstack,GPU 云,unverified,no,https://www.hyperstack.cloud,2026-12-01,https://www.lclone.com/tools/hyperstack/
+Ideogram,图像生成,$20/月起,yes,https://ideogram.ai,2026-12-01,https://www.lclone.com/tools/ideogram/
+ImagineMe,照片克隆,$5 起 (一次性购买 20 积分),yes,https://imagineme.ai,2026-12-01,https://www.lclone.com/tools/imagineme/
+Instant Portrait,照片克隆,unverified,yes,https://instant-portrait.com,2026-12-03,https://www.lclone.com/tools/instant-portrait/
+Instant Singer,声音克隆; 歌声克隆,按量计费，最低 $3.98 起 (2 积分),yes,https://www.instantsinger.com,2026-12-01,https://www.lclone.com/tools/instant-singer/
+InVideo,视频编辑,$20/月起,no,https://invideo.io,2026-12-01,https://www.lclone.com/tools/invideo/
+iZotope RX,音频处理,unverified,unverified,https://www.izotope.com/en/products/rx.html,2026-12-01,https://www.lclone.com/tools/izotope-rx/
+Jobfoto,照片克隆,CHF19 一次性,yes,https://jobfoto.ch,2026-12-01,https://www.lclone.com/tools/jobfoto/
+Kapwing,视频编辑,$16/月起,yes,https://www.kapwing.com,2026-12-01,https://www.lclone.com/tools/kapwing/
+Kits AI,声音克隆; 歌声克隆,$10/月起,yes,https://www.kits.ai,2026-12-01,https://www.lclone.com/tools/kits-ai/
+Kling AI,口型同步,unverified,unverified,https://kling.ai,2026-12-03,https://www.lclone.com/tools/kling-ai/
+Krea,图像生成,$5/月起（Basic 年付促销价，常规价未知）,yes,https://www.krea.ai,2026-12-01,https://www.lclone.com/tools/krea/
+Krisp,音频处理,$16/月起,yes,https://krisp.ai,2026-12-01,https://www.lclone.com/tools/krisp/
+Kubernetes MCP,MCP 服务器,unverified,yes,https://github.com/Flux159/mcp-server-kubernetes,2026-12-01,https://www.lclone.com/tools/kubernetes-mcp/
+LALAL.AI,音频处理,$7.5/月起,yes,https://www.lalal.ai,2026-12-01,https://www.lclone.com/tools/lalal-ai/
+Lambda,GPU 云,按量计费，最低 $0.69/GPU/小时,no,https://lambda.ai,2026-12-01,https://www.lclone.com/tools/lambda-labs/
+LANDR,音频处理,unverified,yes,https://www.landr.com,2026-12-01,https://www.lclone.com/tools/landr/
+Langflow,AI Agent,unverified,yes,https://www.langflow.org,2026-12-01,https://www.lclone.com/tools/langflow/
+LangGraph,AI Agent,unverified,yes,https://github.com/langchain-ai/langgraph,2026-12-01,https://www.lclone.com/tools/langgraph/
+Lazybird,声音克隆,$9/月起,yes,https://www.lazybird.app,2026-12-01,https://www.lclone.com/tools/lazybird/
+Leonardo.Ai,图像生成,$12/月起,yes,https://leonardo.ai,2026-12-01,https://www.lclone.com/tools/leonardo-ai/
+Letta,AI Agent,unverified,yes,https://www.letta.com,2026-12-01,https://www.lclone.com/tools/letta/
+LiblibAI 哩布哩布,图像生成,unverified,yes,https://www.liblib.art,2026-12-03,https://www.lclone.com/tools/liblib/
+Lindy,AI Agent,$29.99/月起,yes,https://www.lindy.ai,2026-12-01,https://www.lclone.com/tools/lindy/
+Linear MCP,MCP 服务器,unverified,yes,https://linear.app/docs/mcp,2026-12-01,https://www.lclone.com/tools/linear-mcp/
+LipDub AI,声音克隆; 视频配音翻译; 口型同步,$29/月起,no,https://lipdub.ai,2026-12-01,https://www.lclone.com/tools/lipdub-ai/
+ListenHub,声音克隆,$12/月起,no,https://listenhub.ai,2026-12-01,https://www.lclone.com/tools/listenhub/
+Listnr,声音克隆,$19/月起,yes,https://listnr.ai,2026-12-01,https://www.lclone.com/tools/listnr/
+LiveImage AI,数字人,$29/月（Starter）,yes,https://liveimage.ai,2026-12-01,https://www.lclone.com/tools/liveimage-ai/
+LooksCraft,数字人,$39/月起,no,https://lookscraft.com,2026-12-01,https://www.lclone.com/tools/lookscraft/
+Loudly,音乐生成,unverified,yes,https://www.loudly.com,2026-12-01,https://www.lclone.com/tools/loudly/
+LTX Studio,视频生成,$15/月起,yes,https://ltx.studio,2026-12-01,https://www.lclone.com/tools/ltx-studio/
+Lucidpic,数字人,unverified,yes,https://lucidpic.com,2026-12-01,https://www.lclone.com/tools/lucidpic/
+Luma Dream Machine,视频生成,$30/月起,yes,https://lumalabs.ai/dream-machine,2026-12-01,https://www.lclone.com/tools/luma-dream-machine/
+Lumo Code,开源自建; AI Agent,免费,yes,https://proton.me/lumo/code,2026-12-19,https://www.lclone.com/tools/lumo-code/
+Magic Hour,声音克隆; 口型同步,$24/月起,yes,https://magichour.ai,2026-11-30,https://www.lclone.com/tools/magic-hour/
+Magic Studio Headshots,照片克隆,$59 起（50 张）,yes,https://magicstudio.com,2026-12-01,https://www.lclone.com/tools/magic-studio-headshots/
+Magik Face,照片克隆,$9.99 起（50 Rubies）,yes,https://magikface.com,2026-12-01,https://www.lclone.com/tools/magik-face/
+Magnific AI,图像编辑,$14.5/月起（Premium 年付折合）,unverified,https://magnific.ai,2026-12-01,https://www.lclone.com/tools/magnific/
+Manus,AI Agent,unverified,yes,https://manus.im,2026-12-01,https://www.lclone.com/tools/manus/
+MatchPhotos,照片克隆,$29（照片包）,yes,https://matchphotos.io,2026-12-01,https://www.lclone.com/tools/matchphotos/
+Memory 知识图谱记忆,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/memory,2026-12-01,https://www.lclone.com/tools/mcp-memory/
+MetaGPT,AI Agent,unverified,yes,https://github.com/FoundationAgents/MetaGPT,2026-12-01,https://www.lclone.com/tools/metagpt/
+Midjourney,图像生成,$10/月起,unverified,https://www.midjourney.com,2026-12-03,https://www.lclone.com/tools/midjourney/
+MiniMax Audio,声音克隆,$5/月起,unverified,https://www.minimax.io,2026-11-30,https://www.lclone.com/tools/minimax-audio/
+Mintshot,照片克隆,$29 起（一次性）,yes,https://mintshot.ai,2026-12-01,https://www.lclone.com/tools/mintshot/
+MisoOne,声音克隆,$9/月起,yes,https://misoone.net,2026-12-01,https://www.lclone.com/tools/misoone/
+Mochi 1,视频生成,unverified,yes,https://www.genmo.ai,2026-12-01,https://www.lclone.com/tools/mochi/
+Modal,GPU 云,unverified,yes,https://modal.com,2026-12-01,https://www.lclone.com/tools/modal/
+Moises,音频处理,unverified,yes,https://moises.ai,2026-12-01,https://www.lclone.com/tools/moises/
+MongoDB MCP,MCP 服务器,unverified,yes,https://github.com/mongodb-js/mongodb-mcp-server,2026-12-01,https://www.lclone.com/tools/mongodb-mcp/
+Moonvalley,视频生成,unverified,unverified,https://www.moonvalley.com,2026-12-01,https://www.lclone.com/tools/moonvalley/
+Mureka,音乐生成,$8/月起,yes,https://www.mureka.ai,2026-12-01,https://www.lclone.com/tools/mureka/
+Murf AI,声音克隆,$19/月起（年付）,yes,https://murf.ai,2026-12-18,https://www.lclone.com/tools/murf-ai/
+Musicfy,声音克隆; 歌声克隆,$8/月起,yes,https://musicfy.lol,2026-12-01,https://www.lclone.com/tools/musicfy/
+Musid.ai,口型同步,$15/月起,no,https://musid.ai,2026-12-01,https://www.lclone.com/tools/musid-ai/
+MVSEP,音频处理,unverified,yes,https://mvsep.com,2026-12-01,https://www.lclone.com/tools/mvsep/
+MyPicNow,照片克隆,$19.99/月起,unverified,https://www.mypicnow.com,2026-12-01,https://www.lclone.com/tools/mypicnow/
+n8n,AI Agent,20€/月起,yes,https://n8n.io,2026-12-01,https://www.lclone.com/tools/n8n/
+NaturalReader,声音克隆,$20.90/月起,yes,https://www.naturalreaders.com,2026-12-18,https://www.lclone.com/tools/naturalreader/
+Nebius,GPU 云,unverified,yes,https://nebius.com,2026-12-01,https://www.lclone.com/tools/nebius/
+Neon MCP,MCP 服务器,unverified,yes,https://github.com/neondatabase/mcp-server-neon,2026-12-01,https://www.lclone.com/tools/neon-mcp/
+Nextify.ai,数字人,$21/月起,yes,https://www.nextify.ai,2026-12-01,https://www.lclone.com/tools/nextify-ai/
+NightCafe,图像生成,unverified,yes,https://creator.nightcafe.studio,2026-12-01,https://www.lclone.com/tools/nightcafe/
+Notion MCP,MCP 服务器,unverified,yes,https://github.com/makenotion/notion-mcp-server,2026-12-01,https://www.lclone.com/tools/notion-mcp/
+Notta,语音转写,$8.17/月起,yes,https://www.notta.ai,2026-12-01,https://www.lclone.com/tools/notta/
+Obsidian MCP,MCP 服务器,unverified,yes,https://github.com/MarkusPfundstein/mcp-obsidian,2026-12-01,https://www.lclone.com/tools/obsidian-mcp/
+OpenAI Agents SDK,AI Agent,unverified,yes,https://github.com/openai/openai-agents-python,2026-12-01,https://www.lclone.com/tools/openai-agents-sdk/
+OpenAI Whisper,语音转写,unverified,yes,https://github.com/openai/whisper,2026-12-01,https://www.lclone.com/tools/whisper/
+OpenAI 平台,模型 API,unverified,yes,https://platform.openai.com,2026-12-01,https://www.lclone.com/tools/openai-platform/
+OpenRouter,模型 API,按量计费，平台费 5.5% 起（无月费订阅）,yes,https://openrouter.ai,2026-12-01,https://www.lclone.com/tools/openrouter/
+OpenVox,声音克隆,一次性 $19.99/平台,yes,https://openvoxai.com,2026-12-01,https://www.lclone.com/tools/openvox/
+Opus Clip,视频编辑,$15/月起,yes,https://www.opus.pro,2026-12-01,https://www.lclone.com/tools/opus-clip/
+OtherYou,数字人,$10/月起,yes,https://otheryou.io,2026-12-01,https://www.lclone.com/tools/otheryou/
+Otter.ai,语音转写,$16.99/用户/月,yes,https://otter.ai,2026-12-01,https://www.lclone.com/tools/otter-ai/
+Panjaya,视频配音翻译; 口型同步,$25 起 (按量计费点数包),yes,https://www.panjaya.ai,2026-12-01,https://www.lclone.com/tools/panjaya/
+Paperspace,GPU 云,$8/月起,yes,https://www.paperspace.com,2026-12-01,https://www.lclone.com/tools/paperspace/
+Perplexity MCP,MCP 服务器,unverified,yes,https://github.com/perplexityai/modelcontextprotocol,2026-12-01,https://www.lclone.com/tools/perplexity-mcp/
+PhotoGPT,照片克隆,$16.66/月起,yes,https://photogptai.com,2026-12-03,https://www.lclone.com/tools/photogpt/
+PhotoPacks.AI,照片克隆,一次性 $24,yes,https://photopacks.ai,2026-12-01,https://www.lclone.com/tools/photopacks-ai/
+Photoroom,图像编辑,$20/月起,yes,https://www.photoroom.com,2026-12-01,https://www.lclone.com/tools/photoroom/
+Picsart,图像编辑,unverified,yes,https://picsart.com,2026-12-01,https://www.lclone.com/tools/picsart/
+PicStudio.AI,照片克隆,$29.99一次性,yes,https://www.picstudio.ai,2026-12-01,https://www.lclone.com/tools/picstudio-ai/
+Pictory,声音克隆,$29/月起,yes,https://pictory.ai,2026-12-18,https://www.lclone.com/tools/pictory/
+Pika,视频生成,$10/月起,yes,https://pika.art,2026-12-01,https://www.lclone.com/tools/pika/
+Pixelcut,图像编辑,$10/月,yes,https://www.pixelcut.ai,2026-12-01,https://www.lclone.com/tools/pixelcut/
+PixVerse,口型同步,$10/月起,yes,https://pixverse.ai,2026-12-31,https://www.lclone.com/tools/pixverse/
+Playground,图像生成,$12/月起,yes,https://playground.com,2026-12-01,https://www.lclone.com/tools/playground/
+Playwright MCP,MCP 服务器,unverified,yes,https://github.com/microsoft/playwright-mcp,2026-12-01,https://www.lclone.com/tools/playwright-mcp/
+PodcastorAI,声音克隆,$9.9/月起,yes,https://podcastor.ai,2026-12-01,https://www.lclone.com/tools/podcastorai/
+PortraitAI,照片克隆,unverified,unverified,https://portraitai.app,2026-12-03,https://www.lclone.com/tools/portraitai/
+PortraitPal,照片克隆,一次性 $45 起,no,https://portraitpal.ai,2026-12-01,https://www.lclone.com/tools/portraitpal/
+PostgreSQL 数据库,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres,2026-12-01,https://www.lclone.com/tools/postgres-mcp/
+Postless,数字人,$19.99/月起,unverified,https://postless.ai,2026-12-01,https://www.lclone.com/tools/postless/
+ProPhotos,照片克隆,$39 起（一次性）,unverified,https://prophotos.ai,2026-12-01,https://www.lclone.com/tools/prophotos/
+Puppeteer 浏览器,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer,2026-12-01,https://www.lclone.com/tools/puppeteer-mcp/
+Qdrant MCP,MCP 服务器,unverified,yes,https://github.com/qdrant/mcp-server-qdrant,2026-12-01,https://www.lclone.com/tools/qdrant-mcp/
+Rask AI,声音克隆; 视频配音翻译; 口型同步,$39/月起,yes,https://www.rask.ai,2026-11-30,https://www.lclone.com/tools/rask-ai/
+ReachOut.AI,声音克隆; 数字人,$249/月起,unverified,https://reachout.ai,2026-12-01,https://www.lclone.com/tools/reachout-ai/
+Reality Defender,深伪检测,unverified,yes,https://www.realitydefender.com,2026-12-01,https://www.lclone.com/tools/reality-defender/
+Recraft,图像生成,unverified,yes,https://www.recraft.ai,2026-12-01,https://www.lclone.com/tools/recraft/
+Redis MCP,MCP 服务器,unverified,yes,https://github.com/redis/mcp-redis,2026-12-01,https://www.lclone.com/tools/redis-mcp/
+Reloop,数字人,$34/月起,yes,https://reloop.so,2026-12-01,https://www.lclone.com/tools/reloop/
+Remove.bg,图像编辑,$18/月起,yes,https://www.remove.bg,2026-12-01,https://www.lclone.com/tools/remove-bg/
+Replicate,模型 API,unverified,yes,https://replicate.com,2026-12-01,https://www.lclone.com/tools/replicate/
+Replit,AI Agent,$18/月起,yes,https://replit.com,2026-12-01,https://www.lclone.com/tools/replit/
+Resemble AI,深伪检测,$350/月起,yes,https://www.resemble.ai,2026-12-03,https://www.lclone.com/tools/resemble-ai/
+Respeecher,声音克隆,$2/小时起（API）,yes,https://www.respeecher.com,2026-12-18,https://www.lclone.com/tools/respeecher/
+Retell AI,AI Agent,unverified,yes,https://www.retellai.com,2026-12-03,https://www.lclone.com/tools/retell-ai/
+Riffusion,音乐生成,$8/月起,yes,https://www.riffusion.com,2026-12-01,https://www.lclone.com/tools/riffusion/
+RunPod,GPU 云,unverified,yes,https://www.runpod.io,2026-12-01,https://www.lclone.com/tools/runpod/
+Runway,视频生成,$12/月起,yes,https://runwayml.com,2026-12-01,https://www.lclone.com/tools/runway/
+Salad,GPU 云,按量计费，最低 $0.015/GPU 小时（RTX 3060 Lowest 优先级）,unverified,https://salad.com,2026-12-01,https://www.lclone.com/tools/salad/
+Sawtly,声音克隆; 视频配音翻译; 口型同步,$99/月起,yes,https://sawtly.com,2026-12-01,https://www.lclone.com/tools/sawtly/
+Scenova,数字人,$29/月起,yes,https://scenova.ai,2026-12-01,https://www.lclone.com/tools/scenova/
+Sensity AI,深伪检测,unverified,unverified,https://sensity.ai,2026-12-01,https://www.lclone.com/tools/sensity-ai/
+Sentry MCP,MCP 服务器,unverified,yes,https://github.com/getsentry/sentry-mcp,2026-12-01,https://www.lclone.com/tools/sentry-mcp/
+Sequential Thinking 逐步推理,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking,2026-12-01,https://www.lclone.com/tools/mcp-sequential-thinking/
+Shopify Dev MCP,MCP 服务器,unverified,yes,https://shopify.dev/docs/apps/build/devmcp,2026-12-01,https://www.lclone.com/tools/shopify-mcp/
+Similarvideo,数字人,$15.2/月起,yes,https://similarvideo.ai,2026-12-01,https://www.lclone.com/tools/similarvideo/
+Slack 消息,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack,2026-12-01,https://www.lclone.com/tools/slack-mcp/
+smolagents,AI Agent,unverified,yes,https://github.com/huggingface/smolagents,2026-12-01,https://www.lclone.com/tools/smolagents/
+Sora,视频生成,unverified,unverified,https://sora.com,2026-12-03,https://www.lclone.com/tools/sora/
+Soundraw,音乐生成,$16.99/月起,yes,https://soundraw.io,2026-12-01,https://www.lclone.com/tools/soundraw/
+SpatialReal,数字人,$19/月起,yes,https://spatialreal.ai,2026-12-01,https://www.lclone.com/tools/spatialreal/
+Spatius,数字人,$16/月起,yes,https://spatius.ai,2026-12-01,https://www.lclone.com/tools/spatius/
+Speechify,配音合成,$29/月起,yes,https://speechify.com,2026-12-03,https://www.lclone.com/tools/speechify/
+SQLite 数据库,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite,2026-12-01,https://www.lclone.com/tools/sqlite-mcp/
+Stable Audio,音乐生成,$12/月起,yes,https://stableaudio.com,2026-12-01,https://www.lclone.com/tools/stable-audio/
+Steve AI,数字人,$15/月起,yes,https://www.steve.ai,2026-12-01,https://www.lclone.com/tools/steve-ai/
+Stripe MCP,MCP 服务器,unverified,yes,https://github.com/stripe/agent-toolkit,2026-12-01,https://www.lclone.com/tools/stripe-mcp/
+Submagic,视频编辑,$19/月,yes,https://www.submagic.co,2026-12-01,https://www.lclone.com/tools/submagic/
+Summ-it,配音合成,$7.99/月起,yes,https://summ-it.pro,2026-12-01,https://www.lclone.com/tools/summ-it/
+Suno,音乐生成,$10/月起,yes,https://suno.com,2026-12-01,https://www.lclone.com/tools/suno/
+Supabase MCP,MCP 服务器,unverified,yes,https://github.com/supabase/mcp,2026-12-01,https://www.lclone.com/tools/supabase-mcp/
+Synthesia,数字人,$19/月起,yes,https://www.synthesia.io,2026-12-01,https://www.lclone.com/tools/synthesia/
+Syntopia,数字人,$29/月起,no,https://syntopia.ai,2026-12-01,https://www.lclone.com/tools/syntopia/
+Talking Avatar AI,声音克隆; 数字人; 口型同步,$29/月起,yes,https://talkingavatar.ai,2026-12-01,https://www.lclone.com/tools/talking-avatar-ai/
+TalkPix,数字人,$5/起,yes,https://www.talkpix.ai,2026-12-01,https://www.lclone.com/tools/talkpix/
+Tavily MCP,MCP 服务器,unverified,yes,https://github.com/tavily-ai/tavily-mcp,2026-12-01,https://www.lclone.com/tools/tavily-mcp/
+Tavus,数字人,$59/月（开发者 Starter）,yes,https://www.tavus.io,2026-11-30,https://www.lclone.com/tools/tavus/
+Tensor.Art,图像生成,unverified,yes,https://tensor.art,2026-12-03,https://www.lclone.com/tools/tensor-art/
+TensorDock,GPU 云,按量计费，最低充值 $5,no,https://www.tensordock.com,2026-12-01,https://www.lclone.com/tools/tensordock/
+Terraform MCP,MCP 服务器,unverified,yes,https://github.com/hashicorp/terraform-mcp-server,2026-12-01,https://www.lclone.com/tools/terraform-mcp/
+TextaVoice,配音合成,unverified,yes,https://www.textavoice.com,2026-12-01,https://www.lclone.com/tools/textavoice/
+Time 时间,MCP 服务器,unverified,yes,https://github.com/modelcontextprotocol/servers/tree/main/src/time,2026-12-01,https://www.lclone.com/tools/mcp-time/
+TinderProfile.ai,照片克隆,$14 起（Like 包，20 张）,yes,https://tinderprofile.ai,2026-12-01,https://www.lclone.com/tools/tinderprofile-ai/
+Together AI,模型 API,unverified,yes,https://www.together.ai,2026-12-03,https://www.lclone.com/tools/together-ai/
+ToneShift,声音克隆; 变声,$4.99 起（一次性购买 Starter Pack）,yes,https://www.toneshift.cc,2026-12-01,https://www.lclone.com/tools/toneshift/
+Topaz Photo AI,图像编辑,unverified,unverified,https://www.topazlabs.com/topaz-photo-ai,2026-12-01,https://www.lclone.com/tools/topaz-photo/
+Translate.Video,声音克隆; 视频配音翻译,$29/月起,yes,https://www.translate.video,2026-12-01,https://www.lclone.com/tools/translate-video/
+Trulience,数字人,$49/月起,yes,https://trulience.com,2026-12-01,https://www.lclone.com/tools/trulience/
+TTSLabs,配音合成,$25/月起,yes,https://ttslabs.ai,2026-12-01,https://www.lclone.com/tools/ttslabs/
+Tunee,声音克隆,unverified,yes,https://tunee.ai,2026-12-01,https://www.lclone.com/tools/tunee/
+TurboScribe,语音转写,$20/月起,yes,https://turboscribe.ai,2026-12-03,https://www.lclone.com/tools/turboscribe/
+TwinTone,数字人,$880/月起,unverified,https://twintone.ai,2026-12-01,https://www.lclone.com/tools/twintone/
+Typecast,声音克隆,$5/月起,yes,https://typecast.ai,2026-12-01,https://www.lclone.com/tools/typecast/
+Uberduck,声音克隆,$2/月起,yes,https://www.uberduck.ai,2026-12-01,https://www.lclone.com/tools/uberduck/
+Udio,音乐生成,$10/月起,yes,https://www.udio.com,2026-12-01,https://www.lclone.com/tools/udio/
+UGC Maker,数字人,$9/月起,yes,https://ugcmaker.io,2026-12-01,https://www.lclone.com/tools/ugc-maker/
+UGCVideo.ai,数字人,$9.5/月起,yes,https://www.ugcvideo.ai,2026-12-01,https://www.lclone.com/tools/ugcvideo-ai/
+UniDub,视频配音翻译,按量计费 ₹1.5/秒,yes,https://unidub.co,2026-12-01,https://www.lclone.com/tools/unidub/
+UnmarkAI,视频配音翻译,$12/月起,unverified,https://unmarkai.net,2026-12-01,https://www.lclone.com/tools/unmarkai/
+Vapi,AI Agent,$29/月起,yes,https://vapi.ai,2026-12-01,https://www.lclone.com/tools/vapi/
+Vast.ai,GPU 云,市价浮动，按秒计费,unverified,https://vast.ai,2026-12-31,https://www.lclone.com/tools/vast-ai/
+VEED,数字人,$25/月起,yes,https://www.veed.io,2026-11-30,https://www.lclone.com/tools/veed/
+Verbalate,声音克隆; 视频配音翻译; 口型同步,$9/月起,yes,https://verbalate.ai,2026-12-01,https://www.lclone.com/tools/verbalate/
+Verbatik,声音克隆,$20/月起,yes,https://verbatik.com,2026-12-01,https://www.lclone.com/tools/verbatik/
+Vercel MCP,MCP 服务器,unverified,yes,https://vercel.com/docs/mcp/vercel-mcp,2026-12-01,https://www.lclone.com/tools/vercel-mcp/
+vidby,声音克隆; 视频配音翻译,unverified,yes,https://vidby.com,2026-12-18,https://www.lclone.com/tools/vidby/
+VideoDubber,视频配音翻译; 口型同步,$15/月起,yes,https://videodubber.ai,2026-12-01,https://www.lclone.com/tools/videodubber/
+Vidnoz AI,数字人,unverified,yes,https://www.vidnoz.com,2026-12-01,https://www.lclone.com/tools/vidnoz-ai/
+Vidu,视频生成,unverified,yes,https://www.vidu.com,2026-12-01,https://www.lclone.com/tools/vidu/
+VikingPic,照片克隆,$3.99/次,unverified,https://www.vikingpic.com,2026-12-01,https://www.lclone.com/tools/vikingpic/
+Visla,声音克隆; 数字人,$15/月起,yes,https://www.visla.us,2026-12-03,https://www.lclone.com/tools/visla/
+Vizard,视频编辑,$29/月起,yes,https://vizard.ai,2026-12-01,https://www.lclone.com/tools/vizard/
+VlogMe,数字人,$9/月起,yes,https://vlogme.ai,2026-12-01,https://www.lclone.com/tools/vlogme/
+Vocal Remover,音频处理,unverified,yes,https://vocalremover.org,2026-12-01,https://www.lclone.com/tools/vocalremover/
+Vocallab AI,声音克隆,$9/月起,yes,https://vocallab.ai,2026-12-01,https://www.lclone.com/tools/vocallab-ai/
+Vocs AI,声音克隆; 歌声克隆; 变声,$5.99/月起,yes,https://vocs.ai,2026-12-03,https://www.lclone.com/tools/vocs-ai/
+Voice-Swap,声音克隆; 变声,£6.99/月起,yes,https://voice-swap.ai,2026-12-03,https://www.lclone.com/tools/voice-swap/
+Voice.ai,声音克隆; 变声,$5/月起,yes,https://voice.ai,2026-11-30,https://www.lclone.com/tools/voice-ai/
+Voicebox,声音克隆; 开源自建,免费,yes,https://voicebox.sh,2026-12-01,https://www.lclone.com/tools/voicebox/
+VoiceChanger,声音克隆; 变声,unverified,yes,https://voicechanger.im,2026-12-01,https://www.lclone.com/tools/voicechanger/
+VoiceCheap,声音克隆; 视频配音翻译; 口型同步,$7/月起,yes,https://www.voicecheap.ai,2026-12-01,https://www.lclone.com/tools/voicecheap/
+Voicemod,声音克隆; 变声,unverified,yes,https://www.voicemod.net,2026-12-18,https://www.lclone.com/tools/voicemod/
+Voiceslab,声音克隆,$7/月起（按年计费）,yes,https://voiceslab.io,2026-12-01,https://www.lclone.com/tools/voiceslab/
+Voicestars,声音克隆,$8.99/月起,unverified,https://voicestars.co,2026-12-01,https://www.lclone.com/tools/voicestars/
+Voicv,声音克隆,$19.9/月起,yes,https://voicv.com,2026-12-01,https://www.lclone.com/tools/voicv/
+Voiser,声音克隆,$6/月起,yes,https://voiser.net,2026-12-18,https://www.lclone.com/tools/voiser/
+VoisLabs,配音合成,₹299/18分钟起 (一次性计费包),yes,https://www.voislabs.com,2026-12-01,https://www.lclone.com/tools/voislabs/
+Vosko AI,视频配音翻译,$11.50/月起,yes,https://www.vosko.ai,2026-12-01,https://www.lclone.com/tools/vosko-ai/
+Vozard,声音克隆; 变声,unverified,unverified,https://www.imobie.com,2026-12-01,https://www.lclone.com/tools/vozard/
+WellSaid Labs,配音合成,$50/月起,yes,https://www.wellsaid.io,2026-12-03,https://www.lclone.com/tools/wellsaid-labs/
+WhisperX,语音转写,unverified,yes,https://github.com/m-bain/whisperX,2026-12-01,https://www.lclone.com/tools/whisperx/
+Windsurf,AI Agent,$20/月起,yes,https://windsurf.com,2026-12-01,https://www.lclone.com/tools/windsurf/
+Wisecut,视频编辑,$29/月起,yes,https://www.wisecut.ai,2026-12-01,https://www.lclone.com/tools/wisecut/
+Wondershare Virbo,数字人,unverified,unverified,https://virbo.wondershare.com,2026-12-01,https://www.lclone.com/tools/wondershare-virbo/
+WordPress MCP,MCP 服务器,unverified,yes,https://github.com/Automattic/wordpress-mcp,2026-12-01,https://www.lclone.com/tools/wordpress-mcp/
+xpression camera,数字人,$12/月起,yes,https://xpressioncamera.com,2026-12-01,https://www.lclone.com/tools/xpression-camera/
+Zapier MCP,MCP 服务器,unverified,yes,https://mcp.zapier.com,2026-12-03,https://www.lclone.com/tools/zapier-mcp/
+即梦 AI,图像生成,unverified,yes,https://jimeng.jianying.com,2026-12-03,https://www.lclone.com/tools/jimeng/
+恒源云,GPU 云,unverified,unverified,https://gpushare.com,2026-12-03,https://www.lclone.com/tools/gpushare/
+扣子 Coze,AI Agent,¥39.9/月起,yes,https://www.coze.cn,2026-12-03,https://www.lclone.com/tools/coze/
+智谱开放平台,模型 API,unverified,yes,https://open.bigmodel.cn,2026-12-01,https://www.lclone.com/tools/zhipu-platform/
+月之暗面开放平台,模型 API,unverified,yes,https://platform.moonshot.cn,2026-12-01,https://www.lclone.com/tools/moonshot-platform/
+海螺 AI,视频生成,unverified,yes,https://hailuoai.com,2026-12-03,https://www.lclone.com/tools/hailuo/
+火山方舟,模型 API,¥6/百万输入tokens起,yes,https://www.volcengine.com/product/ark,2026-12-31,https://www.lclone.com/tools/volcengine-ark/
+百度千帆,模型 API,¥4.9/月（首月促销价，原价未公开）,yes,https://cloud.baidu.com/product/wenxinworkshop,2026-12-01,https://www.lclone.com/tools/baidu-qianfan/
+矩池云,GPU 云,unverified,yes,https://matpool.com,2026-12-31,https://www.lclone.com/tools/matpool/
+硅基流动,模型 API,unverified,yes,https://siliconflow.cn,2026-12-31,https://www.lclone.com/tools/siliconflow/
+网易天音,音乐生成,unverified,yes,https://tianyin.music.163.com,2026-11-29,https://www.lclone.com/tools/tianyin/
+腾讯云语音识别,语音转写,¥7.5/月(年付),yes,https://cloud.tencent.com/product/asr,2026-12-01,https://www.lclone.com/tools/tencent-asr/
+腾讯混元视频,视频生成,unverified,yes,https://github.com/Tencent-Hunyuan/HunyuanVideo,2026-12-01,https://www.lclone.com/tools/hunyuan-video/
+讯飞听见,语音转写,unverified,yes,https://www.iflyrec.com,2026-12-03,https://www.lclone.com/tools/iflyrec/
+通义听悟,语音转写,unverified,yes,https://tingwu.aliyun.com,2026-12-03,https://www.lclone.com/tools/tongyi-tingwu/
+阿里云百炼,模型 API,unverified,yes,https://www.aliyun.com/product/bailian,2026-12-31,https://www.lclone.com/tools/aliyun-bailian/
+魔搭 ModelScope,模型 API,unverified,yes,https://modelscope.cn,2026-12-01,https://www.lclone.com/tools/modelscope/
